@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "leaguecraft",
+	"version": "${version}",
+	"name": "LeagueCraft",
+	"description": "RPG mod inspired by League of Legends",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/leaguecraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.reicao.leaguecraft.LeagueCraft"
+		],
+		"client": [
+			"com.reicao.leaguecraft.LeagueCraftClient"
+		],
+		"fabric-datagen": [
+			"com.reicao.leaguecraft.LeagueCraftDataGenerator"
+		]
+	},
+	"mixins": [
+		"leaguecraft.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
