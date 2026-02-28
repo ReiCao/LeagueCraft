@@ -1,5 +1,8 @@
 package com.reicao.leaguecraft;
 
+import com.reicao.leaguecraft.block.ModBlock;
+import com.reicao.leaguecraft.item.ModItemGroups;
+import com.reicao.leaguecraft.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -11,6 +14,9 @@ public class LeagueCraft implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		LOGGER.info("Hello Fabric world!");
+		ModItemGroups.registerItemGroups();
+		ModItems.resgisterModItems();
+
+		ModBlock.registerModBlocks();
 	}
 }
