@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "leaguecraft:block/petricite_block",
+      "model": "leaguecraft:block/petricite_block"
     }
   }
 }

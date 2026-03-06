@@ -13,10 +13,10 @@ import net.minecraft.util.Identifier;
 
 public class ModBlock {
     public static final Block PETRICITE_LOG = registerBlock("petricite_log",
-            new Block(FabricBlockSettings.copyOf(Blocks.STONE)));
+            new Block(FabricBlockSettings.copyOf(Blocks.STONE).strength(2f)));
 
     public static final Block PETRICITE_BLOCK = registerBlock("petricite_block",
-            new Block(FabricBlockSettings.copyOf(Blocks.STONE)));
+            new Block(FabricBlockSettings.copyOf(Blocks.DIAMOND_BLOCK)));
 
 
 

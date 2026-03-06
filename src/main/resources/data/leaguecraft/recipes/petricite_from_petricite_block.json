@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "leaguecraft:petricite_block"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:petricite",
+    "count": 9
+  }
+}

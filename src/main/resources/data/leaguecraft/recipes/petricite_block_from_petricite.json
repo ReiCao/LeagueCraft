@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "leaguecraft:petricite"
+    }
+  },
+
+  "result": {
+    "item": "leaguecraft:petricite_block",
+    "count": 1
+  }
+}

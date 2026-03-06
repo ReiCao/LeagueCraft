@@ -1,8 +1,11 @@
 {
   "item.leaguecraft.petricite": "Petricite",
   "item.leaguecraft.petricite_chunk": "Petricite Chunk",
+  "item.leaguecraft.basic_boots": "Boots",
 
   "itemgroup.leaguecraft": "LeagueCraft",
+
+  "trinkets.slot.feet.bootslol": "Boot Slot",
 
   "block.leaguecraft.petricite_log": "Petricite Log",
   "block.leaguecraft.petricite_block": "Petricite Block"

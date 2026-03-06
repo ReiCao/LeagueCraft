@@ -17,6 +17,9 @@ public class ModItemGroups {
                             entries.add(ModItems.PETRICITE);
                             entries.add(ModItems.PETRICITE_CHUNK);
 
+                            entries.add(ModItems.BASIC_BOOTS);
+
+
                             entries.add(ModBlock.PETRICITE_LOG);
                             entries.add(ModBlock.PETRICITE_BLOCK);
                         }).build());
