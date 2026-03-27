@@ -3,10 +3,7 @@
     "player"
   ],
   "slots": [
-    "feet/shoes",
     "feet/bootslol",
-    "head/lolitemslot1",
-    "chest/lolitemslot2",
-    "legs/lolitemslot3"
+    "head/lolitemslot"
   ]
 }

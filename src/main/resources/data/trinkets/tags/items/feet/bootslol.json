@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "leaguecraft:basic_boots"
+    "leaguecraft:basic_boots",
+    "leaguecraft:plated_steelcaps",
+    "leaguecraft:swiftness_boots",
+    "leaguecraft:berserker_greaves"
   ]
 }

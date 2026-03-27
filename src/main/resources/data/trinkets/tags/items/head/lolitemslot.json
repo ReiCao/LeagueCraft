@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "leaguecraft:bf_sword",
+    "leaguecraft:cloth_armor",
+    "leaguecraft:dagger",
+    "leaguecraft:long_sword",
+    "leaguecraft:old_pickaxe",
+    "leaguecraft:ruby_crystal",
+    "leaguecraft:chain_vest",
+    "leaguecraft:giant_belt",
+    "leaguecraft:hearthbound_axe",
+    "leaguecraft:phage",
+    "leaguecraft:rectrix",
+    "leaguecraft:recurve_bow",
+    "leaguecraft:steel_sigil",
+    "leaguecraft:tunneler",
+    "leaguecraft:winged_moonplate",
+    "leaguecraft:dead_man_plate",
+    "leaguecraft:experimental_hexplate",
+    "leaguecraft:guardian_angel",
+    "leaguecraft:hullbreaker",
+    "leaguecraft:kraken_slayer",
+    "leaguecraft:overlord_bloodmail",
+    "leaguecraft:spear_of_shojin",
+    "leaguecraft:terminus",
+    "leaguecraft:trailblazer"
+  ]
+}
