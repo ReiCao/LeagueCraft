@@ -3,6 +3,16 @@
   "item.leaguecraft.petricite_chunk": "Pedaço de Petricita",
   "item.leaguecraft.basic_boots": "Botas",
 
+  "item.leaguecraft.bf_sword": "Espada G.P.C.",
+
+  "tooltip.leaguecraft.dead_man_plate.tooltip": "''Só existe um jeito de você tirar essa armadura de mim...'' -homônimo esquecido",
+  "tooltip.leaguecraft.experimental_hexplate.tooltip": "Controle de Grupo pode ser um trabalho ben sujo",
+  "tooltip.leaguecraft.overlord_bloodmail.tooltip": "Somente entre a vida e a morte ele encontrou uma forma de acertar as contas",
+  "tooltip.leaguecraft.trialblazer.tooltip": "Trace seu próprio caminho",
+  "tooltip.leaguecraft.tunneler.tooltip": "Qualquer coisa pode virar uma arma nas mãos certas",
+  "tooltip.leaguecraft.steel_sigil.tooltip": "''Cace o suficiente e os nomes começam a se misturar.'' -Samira",
+
+
   "itemgroup.leaguecraft": "LeagueCraft",
 
   "trinkets.slot.feet.bootslol": "Boot Slot",

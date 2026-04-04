@@ -15,7 +15,7 @@ public class ModItems {
     //BLOCKS
     public static final Item PETRICITE = registerItem("petricite", new Item(new FabricItemSettings()));
 
-    //INGRIDIENT ITEMS
+    //INGREDIENT ITEMS
     public static final Item PETRICITE_CHUNK = registerItem("petricite_chunk", new Item(new FabricItemSettings()));
 
     //BOOTS
@@ -52,7 +52,7 @@ public class ModItems {
     public static final Item OVERLORD_BLOODMAIL = registerItem("overlord_bloodmail", new OverlordBloodmailItem(new FabricItemSettings().maxCount(1)));
     public static final Item SPEAR_OF_SHOJIN = registerItem("spear_of_shojin", new SpearOfShojinItem(new FabricItemSettings().maxCount(1)));
     public static final Item TERMINUS = registerItem("terminus", new TerminusItem(new FabricItemSettings().maxCount(1)));
-    public static final Item TRIALBLAZER = registerItem("trailblazer", new TrialblazerItem(new FabricItemSettings().maxCount(1)));
+    public static final Item TRIALBLAZER = registerItem("trialblazer", new TrialblazerItem(new FabricItemSettings().maxCount(1)));
 
 
     private static Item registerItem(String name, Item item) {
