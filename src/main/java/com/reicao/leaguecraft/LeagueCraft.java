@@ -3,6 +3,7 @@ package com.reicao.leaguecraft;
 import com.reicao.leaguecraft.block.ModBlock;
 import com.reicao.leaguecraft.item.ModItemGroups;
 import com.reicao.leaguecraft.item.ModItems;
+import com.reicao.leaguecraft.util.ModLootTableModifiers;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -18,5 +19,7 @@ public class LeagueCraft implements ModInitializer {
 		ModItems.resgisterModItems();
 
 		ModBlock.registerModBlocks();
+
+		ModLootTableModifiers.modifyLootTables();
 	}
 }
