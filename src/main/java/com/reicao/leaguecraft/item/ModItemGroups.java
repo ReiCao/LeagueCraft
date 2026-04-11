@@ -56,7 +56,7 @@ public class ModItemGroups {
                             entries.add(ModItems.OVERLORD_BLOODMAIL);
                             entries.add(ModItems.SPEAR_OF_SHOJIN);
                             entries.add(ModItems.TERMINUS);
-                            entries.add(ModItems.TRIALBLAZER);
+                            entries.add(ModItems.TRAILBLAZER);
                         }).build());
 
     public static void registerItemGroups() {

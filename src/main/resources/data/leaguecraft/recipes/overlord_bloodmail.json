@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:tunneler"
+    },
+    {
+      "item": "leaguecraft:tunneler"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:overlord_bloodmail",
+    "count": 1
+  }
+}

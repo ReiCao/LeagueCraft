@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:rectrix"
+    },
+    {
+      "item": "leaguecraft:hearthbound_axe"
+    },
+    {
+      "item": "leaguecraft:recurve_bow"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:kraken_slayer",
+    "count": 1
+  }
+}

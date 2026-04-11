@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:tunneler"
+    },
+    {
+      "item": "leaguecraft:dagger"
+    },
+    {
+      "item": "leaguecraft:phage"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:experimental_hexplate",
+    "count": 1
+  }
+}

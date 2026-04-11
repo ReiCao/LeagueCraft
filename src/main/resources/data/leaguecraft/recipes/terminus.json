@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:hearthbound_axe"
+    },
+    {
+      "item": "leaguecraft:recurve_bow"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:terminus",
+    "count": 1
+  }
+}

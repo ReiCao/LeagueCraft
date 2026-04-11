@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:basic_boots"
+    },
+    {
+      "item": "leaguecraft:dagger"
+    },
+    {
+      "item": "leaguecraft:dagger"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:berserker_greaves",
+    "count": 1
+  }
+}

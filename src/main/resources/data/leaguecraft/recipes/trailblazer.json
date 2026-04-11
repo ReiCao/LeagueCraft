@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:winged_moonplate"
+    },
+    {
+      "item": "leaguecraft:chain_vest"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:trailblazer",
+    "count": 1
+  }
+}

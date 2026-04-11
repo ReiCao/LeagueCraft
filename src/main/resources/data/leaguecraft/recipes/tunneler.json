@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:ruby_crystal"
+    },
+    {
+      "item": "leaguecraft:long_sword"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:tunneler",
+    "count": 1
+  }
+}

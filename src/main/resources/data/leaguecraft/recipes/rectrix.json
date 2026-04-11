@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "leaguecraft:long_sword"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:rectrix",
+    "count": 1
+  }
+}

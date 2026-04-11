@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:long_sword"
+    },
+    {
+      "item": "leaguecraft:dagger"
+    },
+    {
+      "item": "leaguecraft:long_sword"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:hearthbound_axe",
+    "count": 1
+  }
+}

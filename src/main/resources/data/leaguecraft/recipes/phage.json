@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:ruby_crystal"
+    },
+    {
+      "item": "leaguecraft:long_sword"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:phage",
+    "count": 1
+  }
+}

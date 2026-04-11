@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:bf_sword"
+    },
+    {
+      "item": "leaguecraft:steel_sigil"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:guardian_angel",
+    "count": 1
+  }
+}

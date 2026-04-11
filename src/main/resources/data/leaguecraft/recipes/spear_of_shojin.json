@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:old_pickaxe"
+    },
+    {
+      "item": "leaguecraft:tunneler"
+    },
+    {
+      "item": "leaguecraft:ruby_crystal"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:spear_of_shojin",
+    "count": 1
+  }
+}

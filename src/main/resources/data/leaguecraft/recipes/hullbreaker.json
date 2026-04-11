@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "leaguecraft:winged_moonplate"
+    },
+    {
+      "item": "leaguecraft:tunne  ler"
+    },
+    {
+      "item": "leaguecraft:old_pickaxe"
+    }
+  ],
+  "result": {
+    "item": "leaguecraft:hullbreaker",
+    "count": 1
+  }
+}
