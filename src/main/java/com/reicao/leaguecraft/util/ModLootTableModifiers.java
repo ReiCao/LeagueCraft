@@ -43,7 +43,7 @@ public class ModLootTableModifiers {
                     MINESHAFT.equals(identifier) || JUNGLE_TEMPLE.equals(identifier) || DESERT_PYRAMID.equals(identifier) || RUINED_PORTAL.equals(identifier)) {
                 LootPool.Builder poolBuilder = LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1))
-                        .conditionally(RandomChanceLootCondition.builder(0.2f)) //chance 1 == 100%, 0.5 == 50%, 0 == 0%
+                        .conditionally(RandomChanceLootCondition.builder(0.4f)) //chance 1 == 100%, 0.5 == 50%, 0 == 0%
                         .with(ItemEntry.builder(ModItems.RUBY_CRYSTAL))
                         .with(ItemEntry.builder(ModItems.DAGGER))
                         .with(ItemEntry.builder(ModItems.CLOTH_ARMOR))
@@ -63,7 +63,7 @@ public class ModLootTableModifiers {
                     || PILLAGER_OUTPOST.equals(identifier)) {
                 LootPool.Builder poolBuilder = LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1))
-                        .conditionally(RandomChanceLootCondition.builder(1f)) //chance 1 == 100%, 0.5 == 50%, 0 == 0%
+                        .conditionally(RandomChanceLootCondition.builder(0.5f)) //chance 1 == 100%, 0.5 == 50%, 0 == 0%
                         .with(ItemEntry.builder(ModItems.CHAIN_VEST))
                         .with(ItemEntry.builder(ModItems.GIANT_BELT))
                         .with(ItemEntry.builder(ModItems.HEATHBOUND_AXE))
@@ -97,7 +97,7 @@ public class ModLootTableModifiers {
             if(TANNERY.equals(identifier)) {
                 LootPool.Builder poolBuilder = LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1))
-                        .conditionally(RandomChanceLootCondition.builder(0.5f)) //chance 1 == 100%, 0.5 == 50%, 0 == 0%
+                        .conditionally(RandomChanceLootCondition.builder(0.7f)) //chance 1 == 100%, 0.5 == 50%, 0 == 0%
                         .with(ItemEntry.builder(ModItems.CLOTH_ARMOR))
                         .with(ItemEntry.builder(ModItems.BASIC_BOOTS))
                         .apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0f, 2.0f)).build());
@@ -107,7 +107,7 @@ public class ModLootTableModifiers {
             if(WEAPONSMITH.equals(identifier)) {
                 LootPool.Builder poolBuilder = LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1))
-                        .conditionally(RandomChanceLootCondition.builder(0.5f)) //chance 1 == 100%, 0.5 == 50%, 0 == 0%
+                        .conditionally(RandomChanceLootCondition.builder(0.7f)) //chance 1 == 100%, 0.5 == 50%, 0 == 0%
                         .with(ItemEntry.builder(ModItems.DAGGER))
                         .with(ItemEntry.builder(ModItems.LONG_SWORD))
                         .with(ItemEntry.builder(ModItems.BF_SWORD))
@@ -118,7 +118,7 @@ public class ModLootTableModifiers {
             if(TOOLSMITH.equals(identifier)) {
                 LootPool.Builder poolBuilder = LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1))
-                        .conditionally(RandomChanceLootCondition.builder(0.5f)) //chance 1 == 100%, 0.5 == 50%, 0 == 0%
+                        .conditionally(RandomChanceLootCondition.builder(0.7f)) //chance 1 == 100%, 0.5 == 50%, 0 == 0%
                         .with(ItemEntry.builder(ModItems.OLD_PICKAXE))
                         .apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0f, 1.0f)).build());
 

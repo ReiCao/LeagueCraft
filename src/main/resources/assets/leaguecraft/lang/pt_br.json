@@ -1,9 +1,35 @@
 {
   "item.leaguecraft.petricite": "Petricita",
   "item.leaguecraft.petricite_chunk": "Pedaço de Petricita",
-  "item.leaguecraft.basic_boots": "Botas",
 
+  "item.leaguecraft.basic_boots": "Botas",
   "item.leaguecraft.bf_sword": "Espada G.P.C.",
+  "item.leaguecraft.cloth_armor": "Couraça de Pano",
+  "item.leaguecraft.dagger": "Adaga",
+  "item.leaguecraft.long_sword": "Espada Longa",
+  "item.leaguecraft.old_pickaxe": "Picareta Velha",
+  "item.leaguecraft.ruby_crystal": "Cristal de Rubi",
+  "item.leaguecraft.berserker_greaves": "Grevas do Berserker",
+  "item.leaguecraft.plated_steelcaps": "Botas Galvanizadas de Aço",
+  "item.leaguecraft.swiftness_boots": "Botas da Rapidez",
+  "item.leaguecraft.chain_vest": "Cota de Malha",
+  "item.leaguecraft.giant_belt": "Cinto Gigante",
+  "item.leaguecraft.hearthbound_axe": "Machado Terremestre",
+  "item.leaguecraft.phage": "Fago",
+  "item.leaguecraft.rectrix": "Retriz",
+  "item.leaguecraft.recurve_bow": "Arco Recurvo",
+  "item.leaguecraft.steel_sigil": "Sigilo de Aço",
+  "item.leaguecraft.tunneler": "Tunelizadora",
+  "item.leaguecraft.winged_moonplate": "Placa Lunar Alada",
+  "item.leaguecraft.dead_man_plate": "Couraça do Defunto",
+  "item.leaguecraft.experimental_hexplate": "Hexoplaca Experimental",
+  "item.leaguecraft.guardian_angel": "Anjo Guardião",
+  "item.leaguecraft.hullbreaker": "Quebracascos",
+  "item.leaguecraft.kraken_slayer": "Mata-Cráquens",
+  "item.leaguecraft.overlord_bloodmail": "Armadura Sangrenta do Suserano",
+  "item.leaguecraft.spear_of_shojin": "Lança de Shojin",
+  "item.leaguecraft.terminus": "Terminus",
+  "item.leaguecraft.trailblazer": "Desbravador",
 
   "tooltip.leaguecraft.dead_man_plate.tooltip": "''Só existe um jeito de você tirar essa armadura de mim...'' -homônimo esquecido",
   "tooltip.leaguecraft.experimental_hexplate.tooltip": "Controle de Grupo pode ser um trabalho ben sujo",
@@ -13,9 +39,10 @@
   "tooltip.leaguecraft.steel_sigil.tooltip": "''Cace o suficiente e os nomes começam a se misturar.'' -Samira",
 
 
-  "itemgroup.leaguecraft": "LeagueCraft",
+  "itemgroup.leaguecraft": "LeagueCraft: Items",
 
   "trinkets.slot.feet.bootslol": "Boot Slot",
+  "trinkets.slot.head.lolitemslot": "LeagueCraft",
 
   "block.leaguecraft.petricite_log": "Madeira de Petricita",
   "block.leaguecraft.petricite_block": "Bloco de Petricita"
