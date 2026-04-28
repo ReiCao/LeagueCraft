@@ -3,6 +3,7 @@ package com.reicao.leaguecraft;
 import com.reicao.leaguecraft.block.ModBlock;
 import com.reicao.leaguecraft.item.ModItemGroups;
 import com.reicao.leaguecraft.item.ModItems;
+import com.reicao.leaguecraft.util.ModCustomTrades;
 import com.reicao.leaguecraft.util.ModLootTableModifiers;
 import net.fabricmc.api.ModInitializer;
 
@@ -21,5 +22,6 @@ public class LeagueCraft implements ModInitializer {
 		ModBlock.registerModBlocks();
 
 		ModLootTableModifiers.modifyLootTables();
+		ModCustomTrades.registerCustomTrades();
 	}
 }

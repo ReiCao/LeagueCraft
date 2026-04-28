@@ -13,14 +13,14 @@ import net.minecraft.util.Identifier;
 public class ModItemGroups {
     public static final ItemGroup LEAGUECRAFT = Registry.register(Registries.ITEM_GROUP, new Identifier(LeagueCraft.MOD_ID, "leaguecraft"),
                 FabricItemGroup.builder().displayName(Text.translatable("itemgroup.leaguecraft"))
-                        .icon(() -> new ItemStack(ModItems.PETRICITE)).entries((displayContext, entries) -> {
+                        .icon(() -> new ItemStack(ModItems.RUBY_CRYSTAL)).entries((displayContext, entries) -> {
                             //INGREDIENT ITEMS
-                            entries.add(ModItems.PETRICITE);
-                            entries.add(ModItems.PETRICITE_CHUNK);
+                            //entries.add(ModItems.PETRICITE);
+                            //entries.add(ModItems.PETRICITE_CHUNK);
 
                             //BLOCKS
-                            entries.add(ModBlock.PETRICITE_LOG);
-                            entries.add(ModBlock.PETRICITE_BLOCK);
+                            //entries.add(ModBlock.PETRICITE_LOG);
+                            //entries.add(ModBlock.PETRICITE_BLOCK);
 
                             //BOOTS
                             entries.add(ModItems.BASIC_BOOTS);
